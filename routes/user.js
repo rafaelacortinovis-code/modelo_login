@@ -13,4 +13,4 @@ router.get('/', (req, res) => {
     });
 });
 
-module.exports = routes; 
+module.exports = router; 

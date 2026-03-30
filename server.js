@@ -1,9 +1,10 @@
 const app = require('./app');
 const dotenv = require('dotenv');
-dotenv.config();
-const port = process.env.port;
 
+dotenv.config();
+
+const port = process.env.PORT || 3000;
 
 app.listen(port, () => {
-    console.log('servidor rodando em http://localhost:${port}');
+    console.log(`Servidor rodando em http://localhost:${port}`);
 });
