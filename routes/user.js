@@ -4,13 +4,13 @@ const db = require('../db');
 
 // Get em usuarios 
 router.get('/', (req, res) => {
-    db.query('SELECT * FROM users' , (err, results) => {
+    db.query('SELECT * FROM users', (err, results) => {
         if (err) {
-            res.status(500).json({error: 'Erro ao buscar usuários'});
-        } else{
-                res.json(results);
+            res.status(500).json({ error: 'Erro ao buscar usuários' });
+        } else {
+            res.json(results);
         }
     });
 });
 
-builtinModules.exports = app; 
+module.exports = routes; 

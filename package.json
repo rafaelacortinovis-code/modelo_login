@@ -17,6 +17,7 @@
   "homepage": "https://github.com/rafaelacortinovis-code/modelo_login#readme",
   "description": "",
   "dependencies": {
+    "dotenv": "^17.3.1",
     "env": "^0.0.2",
     "express": "^5.2.1",
     "mysql2": "^3.20.0"
