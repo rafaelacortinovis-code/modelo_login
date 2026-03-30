@@ -1,0 +1,24 @@
+{
+  "name": "modelo_login",
+  "version": "1.0.0",
+  "main": "sever.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafaelacortinovis-code/modelo_login.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rafaelacortinovis-code/modelo_login/issues"
+  },
+  "homepage": "https://github.com/rafaelacortinovis-code/modelo_login#readme",
+  "description": "",
+  "dependencies": {
+    "env": "^0.0.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0"
+  }
+}
